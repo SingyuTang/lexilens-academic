@@ -1,0 +1,8 @@
+{
+  "name": "LexiLens - Academic Writing Assistant",
+  "description": "A sophisticated AI-powered English writing teaching platform. Capture handwritten or printed text to receive instant, deep academic analysis, grammar corrections, and style improvements using the Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
